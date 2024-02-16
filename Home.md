@@ -68,9 +68,3 @@ Welcome to the ParentChoreSystem GitHub repository! This project is a Java-based
 - **`choreModule`** relies on Java standard libraries.
 - **`lib` folder** contains external libraries (Apache POI).
 - **`UserInterface`** relies on Swing for GUI.
-
-### Contribution Guidelines
-
-If you would like to contribute to the ParentChoreSystem project, please follow our [contribution guidelines](CONTRIBUTING.md).
-
-Thank you for your interest and support in improving household chore management!
