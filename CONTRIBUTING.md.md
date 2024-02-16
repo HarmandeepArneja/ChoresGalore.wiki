@@ -10,7 +10,7 @@ Thank you for considering contributing to the ParentChoreSystem project! We welc
 2. **Clone the Repository:**
    - Clone the forked repository to your local machine using the following command:
      ```bash
-     git clone https://github.com/your-username/ParentChoreSystem.git
+     [git clone https://github.com/your-username/ParentChoreSystem.git](https://github.com/Harmandeep2/ChoresGalore.git)
      ```
 
 3. **Create a Branch:**
