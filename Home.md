@@ -59,6 +59,9 @@ Welcome to the ParentChoreSystem GitHub repository! This project is a Java-based
 4. **`UserInterface` package:**
    - Various GUI classes for interacting with the system.
 
+5. **`DatabaseModule` package:**
+   - Handles database connectivity, setup, and operations.
+
 #### External Components:
 
 1. **`Apache POI`:**
