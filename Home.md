@@ -24,16 +24,20 @@ Welcome to the ParentChoreSystem GitHub repository! This project is a Java-based
    - **`ChildAccountGUI.java`:** GUI for child account interactions.
    - **`ChildRegistration.java`:** GUI for child account registration.
    - **`CompetitionStandings.java`:** GUI displaying competition standings.
-   - **`LoginPage.java`:** GUI for user login.
+   - **`CompetitionGUI.java`:** GUI for creating competitions.
+   - **`ParentLoginPage.java`:** GUI for parent login.
+   - **`ChildLoginPage.java`:** GUI for child login.
    - **`MainPage.java`:** Main GUI for navigating between parent and child accounts.
    - **`ParentAccountGUI.java`:** GUI for parent account interactions.
    - **`ParentRegistration.java`:** GUI for parent account registration.
 
 #### 2. **`test` folder:**
-   - Contains JUnit tests for each class and method to ensure proper functionality.
+   - **`Unit` folder:** Contains JUnit tests for each class and method to ensure proper functionality.
+   - **`IntegratedDBTesting` folder:** Contains manually database testing information.
 
 #### 3. **`lib` folder:**
    - **`Apache POI`:** External library used for creating Excel sheets from chore lists.
+   - **`mysql-connector-j-8.3.0`:** MySQL connector for Java.
    - **`WindowBuilder`:** Tool for designing Swing GUIs.
 
 ### Overall Architecture
@@ -60,11 +64,15 @@ Welcome to the ParentChoreSystem GitHub repository! This project is a Java-based
 1. **`Apache POI`:**
    - External library for creating Excel sheets.
 
-2. **`WindowBuilder`:**
+2. **`mysql-connector-j-8.3.0`:**
+   - MySQL connector for Java.
+
+3. **`WindowBuilder`:**
    - Tool for designing Swing GUIs.
 
 ### Dependencies
 
 - **`choreModule`** relies on Java standard libraries.
-- **`lib` folder** contains external libraries (Apache POI).
+- **`lib` folder** contains external libraries (Apache POI, MySQL connector).
 - **`UserInterface`** relies on Swing for GUI.
+- **`DatabaseModule`** relies on MySQL.
