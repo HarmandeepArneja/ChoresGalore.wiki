@@ -30,6 +30,7 @@ Welcome to the ParentChoreSystem GitHub repository! This project is a Java-based
    - **`MainPage.java`:** Main GUI for navigating between parent and child accounts.
    - **`ParentAccountGUI.java`:** GUI for parent account interactions.
    - **`ParentRegistration.java`:** GUI for parent account registration.
+   - **`SingleChoreDetails.java`:** GUI for chore full details.
 
 #### 2. **`test` folder:**
    - **`Unit` folder:** Contains JUnit tests for each class and method to ensure proper functionality.
