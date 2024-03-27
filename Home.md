@@ -74,6 +74,9 @@ Welcome to the ParentChoreSystem GitHub repository! This project is a Java-based
 3. **`WindowBuilder`:**
    - Tool for designing Swing GUIs.
 
+4. **`jcalendar-1.4.jar`**
+   - External library for Calendar.
+
 ### Dependencies
 
 - **`choreModule`** relies on Java standard libraries.
