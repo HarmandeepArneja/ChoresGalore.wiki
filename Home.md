@@ -40,6 +40,7 @@ Welcome to the ParentChoreSystem GitHub repository! This project is a Java-based
    - **`Apache POI`:** External library used for creating Excel sheets from chore lists.
    - **`mysql-connector-j-8.3.0`:** MySQL connector for Java.
    - **`WindowBuilder`:** Tool for designing Swing GUIs.
+   - **`jcalendar-1.4.jar`:** External library for Calendar.
 
 ### Overall Architecture
 
