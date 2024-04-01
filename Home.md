@@ -35,6 +35,7 @@ Welcome to the ParentChoreSystem GitHub repository! This project is a Java-based
 #### 2. **`test` folder:**
    - **`Unit` folder:** Contains JUnit tests for each class and method to ensure proper functionality.
    - **`IntegratedDBTesting` folder:** Contains manually database testing information.
+   - **`CustomerTests` folder:** Contains test cases for each user stories.
 
 #### 3. **`lib` folder:**
    - **`Apache POI`:** External library used for creating Excel sheets from chore lists.
@@ -81,6 +82,6 @@ Welcome to the ParentChoreSystem GitHub repository! This project is a Java-based
 ### Dependencies
 
 - **`choreModule`** relies on Java standard libraries.
-- **`lib` folder** contains external libraries (Apache POI, MySQL connector).
+- **`lib` folder** contains external libraries (Apache POI, MySQL connector, jCalendar).
 - **`UserInterface`** relies on Swing for GUI.
 - **`DatabaseModule`** relies on MySQL.
